@@ -1,4 +1,10 @@
 Welcome to the KOL wiki!
+
+# 白皮书
+  [白皮书1.1版本](https://github.com/jackoelv/KOL/blob/master/documents/KOL_White_Paper_1.1.pdf)
+  [白皮书1.2版本](https://github.com/jackoelv/KOL/blob/master/documents/KOL_White_Paper_1.2.pdf)
+
+
 # 准备工作：
 1. 收藏网址：https://etherscan.io/address/0x0946e36C2887025c389EF85Ea5f9150E0BEd4D69#writeContract
 2. 下载并安装chrome浏览器
